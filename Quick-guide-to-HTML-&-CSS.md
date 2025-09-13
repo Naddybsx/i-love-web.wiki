@@ -1,17 +1,17 @@
 ## Wat is HTML?
 
-HTML oftewel HyperText markup Language, is de taal voor de structuur en betekenis van webpagina's. Je beschrijft wat iets is (kop, paragraaf, afbeelding etc.), niet hoe het eruitziet. Dat uiterlijk (kleur, lettertype, ruimte etc.) komt later met CSS.
+**HTML** oftewel _HyperText markup Language_, is de taal voor de `structuur en betekenis` van webpagina's. Je beschrijft wat iets is (kop, paragraaf, afbeelding etc.), niet hoe het eruitziet. Dat uiterlijk (kleur, lettertype, ruimte etc.) komt later met CSS.
 
-Handig om te onthouden:
-- HTML = structuur & betekenis
-- CSS = presentatie
-- JavaScript = interactie/gedrag (komt later, nvt)
+**Handig om te onthouden:**
+- `HTML` = structuur & betekenis
+- `CSS` = presentatie
+- `JavaScript` = interactie/gedrag (komt later, nvt)
 
 
 ***
 
 ## Elementen & tags: bouwstenen
-Een element schrijf je met tags: meestal een openingstag en een sluitingstag
+**Een element schrijf je met tags:** meestal een openingstag en een sluitingstag
 
 ```html
 <p> Dit is een paragraaf </p>
@@ -21,7 +21,7 @@ Een element schrijf je met tags: meestal een openingstag en een sluitingstag
 
 Alles ertussen is de inhoud van het element.
 
-Zo heb je ook void elementen, die hebben geen sluitingstag, bvb een image tag:
+Zo heb je ook void elementen, die hebben **geen** sluitingstag, bvb een image tag:
 
 ```html
 <img src="kat.jpg" alt="Rode kat die slaapt">
@@ -45,7 +45,7 @@ Elementen kunnen **in** andere elementen zitten. Het buitenste element is de par
 </section>
 ```
 - Hier is `<section>` de **parent** van `<h2>` en `<ul>`.
-- <li>'s zijn **children** van <ul>
+- `<li>'s` zijn **children** van `<ul>`
 
 
 ***
@@ -83,8 +83,8 @@ Attributen zijn extra eigenschappen die je aan een element meegeeft in de openin
 ```html
 <p class="intro" id="eerste-stuk">Welkom!</p>
 ```
-- class = attribuutnaam
-- intro = waarde
+- class = **attribuutnaam**
+- intro = **waarde**
 
 ### Algemene attributen
 - class="intro" → groepeer of label elementen. Meerdere elementen mogen dezelfde class delen.
@@ -96,17 +96,17 @@ Afbeeldingen:
 ```HTML
 <img src="kat.jpg" alt="Rode kat die slaapt" width="400" height="300">
 ```
-- src = pad naar de afbeelding
-- alt = alternatieve beschrijving
-- width & height, afmetingen (in pixels)
+- `src` = pad naar de afbeelding
+- `alt` = alternatieve beschrijving
+- `width & height`, afmetingen (in pixels)
 
-Links:
+`Links:`
 ```HTML
 <a href="https://voorbeeld.nl">Bezoek site</a>
 ```
 - href= URL waarnaar gelinkt wordt
 
-Buttons:
+`Buttons:`
 ```HTML
 <button type="submit">Verstuur</button>
 ```
@@ -115,7 +115,7 @@ Buttons:
 ***
 
 ## CSS koppelen aan je HTML
-CSS bepaalt het uiterlijk. Je koppelt CSS meestal via een extern bestand:
+CSS bepaalt het **uiterlijk**. Je koppelt CSS meestal via een extern bestand:
 
 ```HTML
 <head>
@@ -125,7 +125,7 @@ CSS bepaalt het uiterlijk. Je koppelt CSS meestal via een extern bestand:
 ***
 
 ## CSS selectors, properties & values
-Een selector is het deel in CSS dat bepaalt welke HTML elementen worden gekozen om stijl op toe te passen.
+Een `selector` is het deel in CSS dat bepaalt welke HTML elementen worden gekozen om stijl op toe te passen.
 
 Een CSS regel ziet er zo uit:
 ```CSS
@@ -134,32 +134,32 @@ property: value;
 property: value;
 }
 ```
-- Selector kiest **welke** elementen je wil stylen
-- Property (eigenschap) + value (waarde) bepalen de stijl.
+- `Selector` kiest **welke** elementen je wil stylen
+- `Property `(eigenschap) + `value `(waarde) bepalen de stijl.
 
-2 soorten selectors:
+**2 soorten selectors:**
 
-1. type selector: pakken elementen op basis van hun tagnaam
+1. `type selector:` pakken elementen op basis van hun tagnaam
 
 ```CSS
 p { color: blue; } /* alle <p> paragraaf elementen */
 h1 { font-size: 2rem; } /* alle <h1> koppen */
 ```
-2. Attribuut gebasseerde slectors (class&id): pakken elementen op basis van labels die jij toevoegt met attributen.
-- class selector: selecteert alle elementen met een bepaalde class
+2. `Attribuut gebasseerde slectors `(class&id): pakken elementen op basis van labels die jij toevoegt met attributen.
+- `class selector`: selecteert alle elementen met een bepaalde class
 
 ```CSS
 .intro { color: green; } /* alles met class="intro" */
 ```
 
-- ID selector: slecteert het element met een specifiek id
+- `ID selector:` slecteert het element met een specifiek id
 ```CSS
 #hoofdtitel { text-align: center; } /* element met id="hoofdtitel" */
 ```
 
 ### Het verschil tussen class & id
-- Class mag meerdere keren gebruikt worden, iseaal om een groep lemeenten dezelfde stijl te geven.
-- ID mag maar een keer voorkomen, bedoeld om een enkel, 
+- `Class` mag **meerdere** keren gebruikt worden, iseaal om een groep lemeenten dezelfde stijl te geven.
+- `ID` mag maar **een** keer voorkomen, bedoeld om een enkel, 
 
 ***
 
@@ -167,10 +167,10 @@ h1 { font-size: 2rem; } /* alle <h1> koppen */
 
 In dit stukje ga ik uitleggen **wat** elk element is, **wanneer** je het gebruikt en zie je een **kort voorbeeld**.
 
-### 1. <body>
-- Wat: de zichtbare inhoud van de pagina
-- Wanneer: altijd, er is precies één <body> per document.
-- Voorbeeld:
+### 1. `<body>`
+- `Wat:` de zichtbare inhoud van de pagina
+- `Wanneer:` altijd, er is precies één <body> per document.
+- `Voorbeeld:`
 
 ```HTML
 <body>
@@ -178,10 +178,10 @@ In dit stukje ga ik uitleggen **wat** elk element is, **wanneer** je het gebruik
 </body>
 ```
 
-### 2. <head>
-- Wat: metadata over de pagina (titel,stylesheets,scripts,meta-tags). Niet zichtbaar als content.
-- Wanneer: altijd aanwezig, hoort direct onder <html>
-- Voorbeeld:
+### 2. `<head>`
+- `Wat:` metadata over de pagina (titel,stylesheets,scripts,meta-tags). Niet zichtbaar als content.
+- `Wanneer:` altijd aanwezig, hoort direct onder <html>
+- `Voorbeeld:`
 ```HTML
 <head>
 <meta charset="utf-8">
@@ -190,48 +190,48 @@ In dit stukje ga ik uitleggen **wat** elk element is, **wanneer** je het gebruik
 </head>
 ```
 
-### 3. <div>
-- Wat: een div is een container zonder betekenis
-- Wanneer: je kan dit overal gebruiken (wordt niet aangeraden!)
-- Voorbeeld:
+### 3. `<div>`
+- `Wat:` een div is een container zonder betekenis
+- `Wanneer:` je kan dit overal gebruiken (wordt niet aangeraden!)
+- `Voorbeeld:`
 ```HTML
 <div class="kaart">
 <p>Generieke wrapper voor styling of layout.</p>
 </div>
 ```
 
-### 4. <header.
-- Wat: inleidende inhoud voor de pagina of voor een sectie/artikel (titel,logo,navigatie,intro)
-- Wanneer: bovenaan een pagina of onderdeel voor introductie
-- Voorbeeld:
+### 4. `<header>`
+- `Wat:` inleidende inhoud voor de pagina of voor een sectie/artikel (titel,logo,navigatie,intro)
+- `Wanneer:` bovenaan een pagina of onderdeel voor introductie
+- `Voorbeeld:`
 ```HTML
 <header>
 <h1>Mijn site</h1>
 </header>
 ```
 
-### 5. headings <h1> - <h6>
-- Wat: koppen die structuur/hierarchie van de inhoud aangeven
-- Wanneer: gebruik **één** <h1> als paginatitel, <h2> voor onderdelen, <h3> voor subonderdelen enz
-- Voorbeeld:
+### 5. `headings <h1> - <h6>`
+-` Wat:` koppen die structuur/hierarchie van de inhoud aangeven
+- `Wanneer:` gebruik **één** <h1> als paginatitel, <h2> voor onderdelen, <h3> voor subonderdelen enz
+- `Voorbeeld:`
 ```HTML
 <h1>Recepten</h1>
 <h2>Ontbijt</h2>
 <h3>Pannenkoeken</h3>
 ```
 
-### 6. <p>
-- Wat: paragraaf (lopende tekst)
-- Wanneer: voor tekstblokken, niet gebruiken als container
-- Voorbeeld:
+### 6. `<p>`
+- `Wat:` paragraaf (lopende tekst)
+- `Wanneer:` voor tekstblokken, niet gebruiken als container
+- `Voorbeeld:`
 ```HTML
 <p>Dit is een duidelijke paragraaf met complete zinnen.</p>
 ```
 
-### 7. <section>
-- Wat: een thematisch onderdeel van de pagina, moet een heading bevatten.
-- Wanneer: om inhoud logisch te groeperen
-- Voorbeeld:
+### 7. `<section>`
+- `Wat:` een thematisch onderdeel van de pagina, moet een heading bevatten.
+- `Wanneer:` om inhoud logisch te groeperen
+- `Voorbeeld:`
 ```HTML
 <section>
 <h2>Kenmerken</h2>
@@ -239,10 +239,10 @@ In dit stukje ga ik uitleggen **wat** elk element is, **wanneer** je het gebruik
 </section>
 ```
 
-### 8. <article>
-- Wat: een zelfstandig stuk content dat los hergebruikt kan worden (blogpost, nieuwsbericht, propductkaart)
-- Wanneer: als het inhoudsblok op zichzelf kan staan en buiten de paginacontext ook nog logisch is.
-- Voorbeeld:
+### 8. `<article>`
+- `Wat:` een zelfstandig stuk content dat los hergebruikt kan worden (blogpost, nieuwsbericht, propductkaart)
+- `Wanneer:` als het inhoudsblok op zichzelf kan staan en buiten de paginacontext ook nog logisch is.
+- `Voorbeeld:`
 ```HTML
 <article class="bericht">
 <header><h2>Titel van het artikel</h2></header>
@@ -250,10 +250,10 @@ In dit stukje ga ik uitleggen **wat** elk element is, **wanneer** je het gebruik
 </article>
 ```
 
-### 9. <ul> en <li>
-- Wat: ongeordende lijst (ul) met items (li)
-- Wanneer: voor opsommingen zonder vaste volgorde (anders gebruik je ,ol> voor geordende lijsten)
-- Voorbeeld:
+### 9. `<ul> en <li>`
+- `Wat:` ongeordende lijst (ul) met items (li)
+- `Wanneer:` voor opsommingen zonder vaste volgorde (anders gebruik je ,ol> voor geordende lijsten)
+- `Voorbeeld:`
 ```HTML
 <ul>
 <li>Snel</li>
@@ -262,28 +262,28 @@ In dit stukje ga ik uitleggen **wat** elk element is, **wanneer** je het gebruik
 </ul>
 ```
 
-### 10. <a> anchor/link
-- Wat: hyperlink naar een andere pagina, sectie of bestand.
-- Wanneer: voor navigatie of verwijzing naar een URL
-- Voorbeeld:
+### 10. `<a> anchor/link`
+- `Wat:` hyperlink naar een andere pagina, sectie of bestand.
+- `Wanneer:` voor navigatie of verwijzing naar een URL
+- `Voorbeeld:`
 ```HTML
 <a href="/contact">Ga naar contact</a>
 ```
 > link tekst moet beschrijvend zijn(niet: "klik hier")
 
-### 11. <img>
-- Wat: afbeelding
-- Wanneer: om informatieve of decoratieve beelden te tonen
-- Voorbeeld:
+### 11. `<img>`
+- `Wat:` afbeelding
+- `Wanneer:` om informatieve of decoratieve beelden te tonen
+- `Voorbeeld:`
 ```HTML
 <img src="kat.jpg" alt="Rode kat die slaapt">
 ```
 > **Alt-tekst:** beschrijf de betekenis van de afbeelding (altijd doen!). Is het puur decoratief gebruik `alt=""`
 
-### 12. <button>
-- Wat: actieknop
-- Wanneer: voor acties op de huidige pagina (gebruik het niet voor navigatie naar een nieuwe URL)
-- Voorbeeld:
+### 12. `<button>`
+- `Wat:` actieknop
+- `Wanneer:` voor acties op de huidige pagina (gebruik het niet voor navigatie naar een nieuwe URL)
+- `Voorbeeld:`
 ```HTML
 <button type="button">Toon meer</button>
 ```
@@ -291,13 +291,13 @@ In dit stukje ga ik uitleggen **wat** elk element is, **wanneer** je het gebruik
 ***
 
 ## Semantiek: gericht kiezen van elementen
-Semantiek = betekenis geven met je keuze van elementen. Dit helpt toegankelijkheid.
+`Semantiek` = betekenis geven met je keuze van elementen. Dit helpt toegankelijkheid.
 
 ### section vs article
 
-- Gebruik article als het inhoudsblok op zichzelf staat en buiten de pagina logisch blijft (nieuwsbericht, blogpost, forumbericht, productkaart met onafhankelijke info).
+- Gebruik `article` als het inhoudsblok op zichzelf staat en buiten de pagina logisch blijft (nieuwsbericht, blogpost, forumbericht, productkaart met onafhankelijke info).
 
-- Gebruik section voor een onderdeel/hoofdstuk binnen je pagina. Vaak is een section onderdeel van een artikel of van de site-structuur en hoort er een heading bij.
+- Gebruik `section` voor een onderdeel/hoofdstuk binnen je pagina. Vaak is een section onderdeel van een artikel of van de site-structuur en hoort er een heading bij.
 
 ```HTML
 <main>
@@ -318,9 +318,9 @@ Semantiek = betekenis geven met je keuze van elementen. Dit helpt toegankelijkhe
 
 ### button vs a
 
-Gebruik <a> voor navigatie naar een URL (andere pagina/sectie/bestand). Zonder href is het géén echte link.
+Gebruik `<a>` voor navigatie naar een URL (andere pagina/sectie/bestand). Zonder href is het géén echte link.
 
-Gebruik <button> voor acties op de zelfde pagina (uitklappen, modaal openen, formulier versturen). In formulieren: type="submit" of type="reset". Buiten formulieren: vaak type="button".
+Gebruik `<button>` voor acties op de zelfde pagina (uitklappen, modaal openen, formulier versturen). In formulieren: `type="submit"` of `type="reset"`. Buiten formulieren: vaak `type="button"`.
 
 ```HTML
 <!-- Navigatie -->
@@ -332,7 +332,7 @@ Gebruik <button> voor acties op de zelfde pagina (uitklappen, modaal openen, for
 ```
 
 ### Over div
-<div> heeft geen eigen betekenis. Het is een neutrale container. Gebruik het alleen als er geen beter, betekenisvoller element is. Beter leesbare, beter navigeerbare code ontstaat als je gerichte elementen kiest (section, article, header, p, ul, li, button, a, img, …).
+`<div>` heeft geen eigen betekenis. Het is een neutrale container. Gebruik het alleen als er geen beter, betekenisvoller element is. Beter leesbare, beter navigeerbare code ontstaat als je gerichte elementen kiest (section, article, header, p, ul, li, button, a, img, …).
 
 
 
