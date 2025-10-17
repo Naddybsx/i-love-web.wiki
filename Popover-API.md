@@ -1,4 +1,4 @@
-# Onderzoek: Hoe kan ik een progressive enhanced navigatie maken?
+# Onderzoek: Hoe kan ik een progressive enhanced hamburger-navigatie maken?
 
 _Tijdens mijn project ben ik begonnen met het onderzoeken van hoe ik een hoofdnavigatie kan maken die toegankelijk is. Ik wilde vooral weten hoe ik dat op een manier kon doen die werkt zonder afhankelijk te zijn van JavaScript, want dat past bij het principe Progressive enhancement._
 
@@ -93,6 +93,44 @@ Je kunt met CSS inspelen op die open/dicht status via de pseudo class :popover-o
   /* stijlen die gelden wanneer het popover open is */
 }
 ```
+
+***
+
+## Waarom dit aansluit op Progressive enhancement
+Tijdens mijn onderzoek kwam ik erachter dat de Popover API een heel goed voorbeeld is van wat Progressive enhancement betekent.
+
+Dat principe houdt in dat je:
+
+1. Eerst een basis maakt die werkt met alleen HTML (puur semantiek & inhoud)
+2. Daarna voeg je verbeteringen toe met CSS, JS (moderne browser features)
+3. En als de browser die extra features niet ondersteunt, blijft de basis gewoon bruikbaar
+
+De Popover API past hier goed bij, omdat:
+- Het volledig werkt op HTML niveau (zonder JS)
+- Oudere browsers die het attribuut niet kennen het gewoon negeren
+- Met CSS extra lagen kunt toevoegen, zoals animaties en transities.
+
+Dat betekent dus dat je stap voor stap kunt bouwen: eerst een gewone navigatie, dan verrijk je die met popover gedrag, en daarna maak je hem visueel mooier en soepeler.
+
+
+***
+
+
+## Hoe de Popover API helpt met toegankelijkheid
+De Popover API is ontworpen met toegankelijkheid in gedachten. Wat vroeger lastig was om goed te doen met JavaScript, doet de browser nu automatisch.
+
+### Focusmanagement
+Als het popover opent, verplaatst de browser de focus automatisch naar binnen. Als het sluit, gaat de focus terig naar het element dat het opende. Zo raken toetsenbordgebruikers niet verdwaald.
+
+### Light dismiss behavior
+In de standaardmodus (popover of popover="auto") wordt het popover automatisch gesloten als iemand buiten het venster klikt of de Esc toets indrukt. Dit heet light dismiss en hoort bij verwacht gebruikersgedrag.
+
+### Screenreader semantiek
+Een geopend popover komt in de top layer. Screenreaders herkennen dat als een tijdelijk interface element. De browser zorgt er dus voor dat de juiste context wordt meegestuurd, je hoeft geen extra aria attributen te gebruiken om het basaal toegankelijk te maken.
+
+Met andere woorden:
+Je krijgt veel toegankelijkheid gratis
+
 
 ***
 
