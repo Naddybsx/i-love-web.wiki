@@ -255,3 +255,21 @@ h2.svelte-abc123 {
 
 
 ***
+
+## Data ophalen en doorgeven
+Naast `+page.svelte` maken we in SvelteKit ook gebruik van `+page.server.js`. Dit bestand gebruik je voor `server logica` die bij die pagina hoort. Denk bijvoorbeeld aan het ophalen en voorbereiden van data voordat je pagina wordt weergegeven.
+
+Je data staat niet altijd direct in je .svelte bestand. Vaak komt deze uit een `API of CMS`. Je pagina moet die data dus eerst ophalen voordat je bvb namen, afbeeldingen of andere informatie kunt laten zien.
+
+```bash
+│ ├ members/
+│ │ └ +page.svelte
+│ │ └ +page.server.js
+
+```
+> +page.server.js haalt de data op --> +page.svelte laat de data zien.
+
+## Wat is load?
+Om data voor een pagina op te halen gebruikt SvelteKit een speciale functie genaamd `load`. 
+
+
